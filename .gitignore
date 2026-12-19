@@ -1,0 +1,9 @@
+.idea/
+.venv/
+data/raw/
+data/*.pdf
+data/processed/barranquilla_ratings.csv
+data/processed/sovereign_ratings.csv
+note/*.docx
+~$*
+Colombia_Country_Risk_Project_Brief.md

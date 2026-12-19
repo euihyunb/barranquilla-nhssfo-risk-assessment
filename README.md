@@ -42,9 +42,9 @@ its endnotes.
 code/
   01_download_weo.py      WEO April 2023: Colombia and peers, 2015 to 2028
   02_weo_latest.py        WEO October 2026: same variables, for the ex-post review
-  03_barranquilla.py      DNP municipal cash operations: five-city fiscal ratios
+  03_Barranquilla.py      DNP municipal cash operations: five-city fiscal ratios
   04_RSUI_data.py         IMF Reported Social Unrest Index: Colombia, monthly
-  05_wgi.py               World Bank governance scores: five countries
+  05_wgi_data.py          World Bank governance scores: five countries
   06_charts.py            Charts used in the note
 data/
   processed/              Cleaned panels and hand-collected tables
