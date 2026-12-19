@@ -1,0 +1,62 @@
+date,item,value,unit,status,document,table,pdf_page
+2021-12,total_debt,2665376,COP million,actual,MFMP 2023-2032,Tabla 10,87
+2021-12,adjusted_current_revenue,1350689,COP million,actual,MFMP 2023-2032,Tabla 10,87
+2021-12,operating_savings,953528,COP million,actual,MFMP 2023-2032,Tabla 10,87
+2021-12,interest,81115,COP million,actual,MFMP 2023-2032,Tabla 10,87
+2021-12,debt_to_adjusted_current_revenue,197.3,percent,actual,MFMP 2023-2032,Tabla 10,87
+2021-12,interest_to_operating_savings,8.5,percent,actual,MFMP 2023-2032,Tabla 10,87
+2021-12,afd,439926,COP million,actual,MFMP 2023-2032,Tabla 11,89
+2021-12,deutsche_bank,381840,COP million,actual,MFMP 2023-2032,Tabla 11,89
+2021-12,local_bonds,394366,COP million,actual,MFMP 2023-2032,Tabla 11,89
+2022-06,total_debt,2628163,COP million,actual,MFMP 2023-2032,Tabla 12,98
+2022-06,afd,448400,COP million,actual,MFMP 2023-2032,Tabla 12,97
+2022-06,deutsche_bank,381840,COP million,actual,MFMP 2023-2032,Tabla 12,97
+2022-06,local_bonds,394366,COP million,actual,MFMP 2023-2032,Tabla 12,97
+2023-12,total_debt,3296050,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2023-12,adjusted_current_revenue,1892172,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2023-12,operating_savings,1463929,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2023-12,interest,313301,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2023-12,debt_to_adjusted_current_revenue,174.19,percent,projection,MFMP 2023-2032,Tabla 26,163
+2023-12,interest_to_operating_savings,21.4,percent,projection,MFMP 2023-2032,Tabla 26,163
+2024-12,total_debt,3032297,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2024-12,adjusted_current_revenue,2100599,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2024-12,operating_savings,1661960,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2024-12,interest,312913,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2024-12,debt_to_adjusted_current_revenue,144.35,percent,projection,MFMP 2023-2032,Tabla 26,163
+2024-12,interest_to_operating_savings,18.83,percent,projection,MFMP 2023-2032,Tabla 26,163
+2025-12,total_debt,2624598,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2025-12,adjusted_current_revenue,2379674,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2025-12,operating_savings,1923638,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2025-12,interest,287841,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2025-12,debt_to_adjusted_current_revenue,110.29,percent,projection,MFMP 2023-2032,Tabla 26,163
+2025-12,interest_to_operating_savings,14.96,percent,projection,MFMP 2023-2032,Tabla 26,163
+2026-12,total_debt,2288576,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2026-12,adjusted_current_revenue,2522748,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2026-12,operating_savings,2046965,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2026-12,interest,251625,COP million,projection,MFMP 2023-2032,Tabla 26,163
+2026-12,debt_to_adjusted_current_revenue,90.72,percent,projection,MFMP 2023-2032,Tabla 26,163
+2026-12,interest_to_operating_savings,12.29,percent,projection,MFMP 2023-2032,Tabla 26,163
+2023-12,total_debt,3014467,COP million,actual,MFMP 2025-2034,Tabla 11,71
+2024-12,total_debt,3158786,COP million,actual,MFMP 2025-2034,Tabla 11,71
+2024-12,adjusted_current_revenue,3199176,COP million,actual,MFMP 2025-2034,Tabla 11,71
+2024-12,operating_savings,2584894,COP million,actual,MFMP 2025-2034,Tabla 11,71
+2024-12,interest,346962,COP million,actual,MFMP 2025-2034,Tabla 11,71
+2024-12,debt_to_adjusted_current_revenue,98.7,percent,actual,MFMP 2025-2034,Tabla 11,71
+2024-12,interest_to_operating_savings,13.4,percent,actual,MFMP 2025-2034,Tabla 11,71
+2024-12,afd,750337,COP million,actual,MFMP 2025-2034,Tabla 12,71
+2024-12,local_bonds,394366,COP million,actual,MFMP 2025-2034,Tabla 12,71
+2024-12,deutsche_bank,382205,COP million,actual,MFMP 2025-2034,Tabla 12,71
+2024-12,idb,336547,COP million,actual,MFMP 2025-2034,Tabla 12,72
+2025-12,debt_to_adjusted_current_revenue,98.7,percent,projection,MFMP 2025-2034,Tabla 18,113
+2026-12,debt_to_adjusted_current_revenue,99.5,percent,projection,MFMP 2025-2034,Tabla 18,113
+2027-12,debt_to_adjusted_current_revenue,97.8,percent,projection,MFMP 2025-2034,Tabla 18,113
+2028-12,debt_to_adjusted_current_revenue,95.5,percent,projection,MFMP 2025-2034,Tabla 18,113
+2025-06,total_debt,3414319,COP million,actual,MFMP 2026-2035,Tabla 13,87
+2025-06,afd,720503,COP million,actual,MFMP 2026-2035,Tabla 13,87
+2025-06,local_bonds,394366,COP million,actual,MFMP 2026-2035,Tabla 13,87
+2025-06,jpmorgan,350000,COP million,actual,MFMP 2026-2035,Tabla 13,87
+2025-06,idb,340245,COP million,actual,MFMP 2026-2035,Tabla 13,87
+2026-12,debt_to_adjusted_current_revenue,99.2,percent,projection,MFMP 2026-2035,Tabla 19,128
+2027-12,debt_to_adjusted_current_revenue,98.4,percent,projection,MFMP 2026-2035,Tabla 19,128
+2028-12,debt_to_adjusted_current_revenue,96.5,percent,projection,MFMP 2026-2035,Tabla 19,128
+2029-12,debt_to_adjusted_current_revenue,79.7,percent,projection,MFMP 2026-2035,Tabla 19,128
