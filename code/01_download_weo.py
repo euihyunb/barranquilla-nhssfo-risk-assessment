@@ -57,4 +57,4 @@ print(panel[panel["ISO"] == "COL"][["year", "interest_gdp", "interest_rev"]])
 print(panel[panel["year"] == 2022][["ISO", "interest_gdp", "interest_rev"]])
 
 # save panel
-panel.to_csv("../data/processed/2023aprweo_panel.csv", index=False)
+panel.to_csv(project/"data"/"processed"/"2023aprweo_panel.csv", index=False)
